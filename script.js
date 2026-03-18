@@ -5,12 +5,12 @@ const surpriseButton = document.getElementById('surpriseButton');
 
 const variants = [
   {
-    title: 'La página de Manuela',
+    title: 'Andrea demo',
     subtitle: 'Mandá por WhatsApp lo que quieras que haga y yo voy cambiando esta web.',
     prompt: '“Cambiá el color de fondo a lavanda y hacé el botón más elegante.”'
   },
   {
-    title: 'Manuela, edición express',
+    title: 'Andrea demo, edición express',
     subtitle: 'Pedí una idea, un cambio visual o un ajuste de estilo. Sparky lo traduce en web.',
     prompt: '“Hacela más cálida, con un tono crema y detalles coral.”'
   },

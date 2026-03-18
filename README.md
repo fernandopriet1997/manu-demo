@@ -1,4 +1,4 @@
-# manu-demo
+# andrea-demo
 
 Demo estática simple para publicar en GitHub Pages.
 
@@ -10,7 +10,7 @@ Demo estática simple para publicar en GitHub Pages.
    git init
    git branch -M main
    git add .
-   git commit -m "init manu demo"
+   git commit -m "init andrea demo"
    git remote add origin <URL_DEL_REPO>
    git push -u origin main
    ```
